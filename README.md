@@ -1,9 +1,6 @@
 # Project-diva-arcade-controller
 
-
-PICTURE
-
-PICTURE
+[Image](Pics/preview.png)
 
 # What is this?  
 This project is a custom project diva controller that can be printed using a bambu lab a1 mini. It measures 480mm (split into 3 parts) in width, 160-170mm in length and 170mm in height, so it is a bit smaller than the actual thing.  
@@ -25,17 +22,18 @@ The bottom part can either be left alone or it can be secured by drilling a few 
 
 # BOM  
 
-TODO MAKE THIS A TABLE
+
 | NAME | QTY | NOTE / LINK | PRICE |
 | :--- | :---: | :--- | :--- |
-| **3D printing filament (PLA)** | XX | Calculated at £20 per kg filament | — |
+| **3D printing filament (PLA)** | 1kg | Calculated at £20 per kg filament | 20 |
 | **8x M8 20mm steel dowels** | 2 | [AliExpress Link](https://www.aliexpress.com/item/1005009401701158.html) | £5.50 |
 | **100mm generic pushbutton** | 4 | [AliExpress Link](https://www.aliexpress.com/item/4000099507828.html) | £16.60 |
 | **SANWA OBSN 30mm** | 12 | [AliExpress Link](https://www.aliexpress.com/item/1005008270323427.html) | £33.48 |
 | **Wooden sheet** | 1 | Already owned | £0.00 |
 | **USB encoder** | 1 | [AliExpress Link](https://www.aliexpress.com/item/1005007184488400.html) | £5.50 |
-| **TOTAL (Excl. Filament)** | | **GBP (£)** | **£61.08** |
-| **TOTAL (Excl. Filament)** | | **USD ($)** | **$81.95** |
+| **TOTAL (Excl. Filament)** | | **GBP (£)** | **£81.08** |
+| **TOTAL (Excl. Filament)** | | **USD ($)** | **$101.95** |
 
 
 # Orientation To print pieces
+Look at the [pics folder](Pics) to see how to print
