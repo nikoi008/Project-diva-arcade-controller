@@ -1,6 +1,6 @@
 # Project-diva-arcade-controller
 
-[Image](Pics/preview.png)
+![Image](Pics/preview.png)
 
 # What is this?  
 This project is a custom project diva controller that can be printed using a bambu lab a1 mini. It measures 480mm (split into 3 parts) in width, 160-170mm in length and 170mm in height, so it is a bit smaller than the actual thing.  
