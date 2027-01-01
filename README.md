@@ -20,6 +20,8 @@ A 3d printer with a minimum print volume of 180x180x180mm
 Assuming you have already printed all the parts installation is very simple, just slide in the dowels (make sure theyre fully inserted), and youre done for the top bit!
 The bottom part can either be left alone or it can be secured by drilling a few holes in the case or just using a hinge.
 
+# Wiring  
+Wiring it is pretty simple, just use the happ wires to connect it to the usb encoder, and daisy chain a ground connection on the second pin of each button. Im not attaching the wiring diagram since if you choose to use a different one it will have different placements
 # BOM  
 
 
